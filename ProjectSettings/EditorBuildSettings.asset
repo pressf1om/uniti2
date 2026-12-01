@@ -14,6 +14,13 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/GameOver.unity
     guid: b4eadfa9b6245c946b5765bc280be64f
+  - enabled: 1
+    path: Assets/Scenes/Multiplayer_01.unity
+    guid: 766ea3cf7b7504f419b2e1e18095d3db
+  - enabled: 1
+    path: Assets/Scenes/VR_01.unity
+    guid: 5d2c770eaadba449ea25adabfa21cfad
   m_configObjects:
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 630921d645dea4be3ad5fd202ed85600, type: 2}
     com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 3a9208bd7e7754a9eae90504a33b7605, type: 2}
+  m_UseUCBPForAssetBundles: 0

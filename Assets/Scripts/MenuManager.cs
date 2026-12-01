@@ -10,6 +10,16 @@ public class MenuManager : MonoBehaviour // Компонент обрабаты�
         SceneManager.LoadScene("Game"); // Загружает сцену Game вместо главного меню.
     } // Конец блока метода StartGame.
 
+    public void StartMultiplayer() // Открывает отдельную сетевую сцену.
+    { // Начало метода StartMultiplayer.
+        SceneManager.LoadScene("Multiplayer_01"); // Загружает арену с Mirror.
+    } // Конец метода StartMultiplayer.
+
+    public void StartVr() // Открывает учебную VR-сцену.
+    { // Начало метода StartVr.
+        SceneManager.LoadScene("VR_01"); // Загружает тир с XR Interaction Toolkit.
+    } // Конец метода StartVr.
+
     public void ExitGame() // Метод для кнопки выхода из игры.
     { // Начало блока метода ExitGame.
         Application.Quit(); // Запрашивает завершение приложения в собранной игре.
